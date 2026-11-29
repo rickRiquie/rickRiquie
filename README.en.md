@@ -2,40 +2,68 @@
   <a href="https://github.com/rickRiquie">
     <img src="https://img.shields.io/badge/PT--BR-161B22?style=flat-square" alt="Português" />
   </a>
-  <img src="https://img.shields.io/badge/EN-2DD4BF?style=flat-square" alt="English" />
+  <img src="https://img.shields.io/badge/EN-D96B27?style=flat-square" alt="English" />
 </div>
 
-<div align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1400&color=2DD4BF&vCenter=true&width=680&lines=Ricardo+Amorim+%7C+Back-end+Developer;Node.js+%C2%B7+TypeScript+%C2%B7+REST+APIs;API+Security+(OWASP)+%C2%B7+AWS+Cloud+Practitioner" alt="Ricardo Amorim" />
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/ricardo-almeida-8277b2276/" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+      <img alt="> ricardo.almeida | dev · ia aplicada · cybersecurity" src="./assets/banner-dark.svg" width="100%" />
+    </picture>
+  </a>
+</p>
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/ricardo-amorim-8277b2276/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=2DD4BF" alt="LinkedIn" />
+<p align="center">
+  <strong>Junior Back-end Developer</strong> | Node.js · TypeScript · REST APIs | Cybersecurity · AWS Certified · Applied AI
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ricardo-almeida-8277b2276/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-D96B27?style=for-the-badge" alt="LinkedIn" />
   </a>
   <a href="mailto:ricardo.contato14@outlook.com">
-    <img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=maildotru&logoColor=2DD4BF" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=maildotru&logoColor=D96B27" alt="Email" />
   </a>
-  <img src="https://img.shields.io/badge/Santos%2C%20Brazil-161B22?style=for-the-badge&color=161B22&labelColor=161B22" alt="Santos, Brazil" />
+  <img src="https://img.shields.io/badge/Santos%2C%20Brazil-161B22?style=for-the-badge" alt="Santos, Brazil" />
 </p>
 
 ---
 
 ### About
 
-Back-end Developer focused on **Node.js, TypeScript, and REST APIs**, combining software engineering with a formal background in **Cyber Defense** and **AWS Cloud Practitioner** certification. Currently working on production integrations and business automations, with strong focus on clean architecture, access control, and API security.
+Junior Back-end Developer with a strong foundation in **Node.js** and **TypeScript**, production experience with **REST API** integrations, and a degree in **Cyber Defense**. I work with business rule automation, microservices, relational and non-relational databases, Docker, and AWS — focused on clean architecture, least-privilege access control (PoLP), and API security.
 
 ---
 
-### 💼 Experience
+### 💼 Work Experience
 
-- **ItGoal** — *Zoho Developer* `2025 – Present`
-  - Building custom Deluge scripts and business rule automations integrated via REST APIs.
-  - Implementing role-based permissions and least-privilege access control (PoLP), along with corporate data-flow monitoring.
+Below is an overview of my most recent work experience:
 
-- **Compass.uol** — *Back-end Developer Intern* `08/2024 – 01/2025`
-  - Developed microservices and REST APIs with Node.js, TypeScript, and JavaScript in Agile (Scrum) teams with code reviews.
-  - Modeled relational and non-relational databases with MySQL (Sequelize) and MongoDB (Mongoose), containerized services with Docker, and integrated with AWS.
+<a href="https://itgoal.com.br/" target="_blank">
+  <img align="left" height="76" width="76" alt="ItGoal" src="./assets/itgoal.svg" />
+</a>
+
+**Zoho Developer** <br/>
+[**ItGoal**](https://itgoal.com.br/) • Full-time · `2025 – Present` <br/>
+Languages & Technologies: `Deluge`, `REST APIs`, `Zoho CRM/Desk`, `PoLP` <br/>
+Focus: Business rule automation, REST API integrations, least-privilege access control, and corporate data-flow monitoring.
+
+<br/>
+
+<a href="https://compass.uol/" target="_blank">
+  <img align="left" height="76" width="76" alt="Compass.uol" src="./assets/compass.svg" />
+</a>
+
+**Back-end Developer Intern** <br/>
+[**Compass.uol**](https://compass.uol/) • Internship · `08/2024 – 01/2025` <br/>
+Languages & Technologies: `Node.js`, `TypeScript`, `MySQL`, `MongoDB`, `Docker`, `AWS` <br/>
+Focus: Microservices and REST APIs with Sequelize/Mongoose, Docker containerization, and Agile (Scrum) teams with code reviews.
+
+<br/>
+
+Please find me on [**LinkedIn**](https://www.linkedin.com/in/ricardo-almeida-8277b2276/) for a more detailed description of my work experience, education, and certifications.
 
 ---
 
@@ -45,8 +73,8 @@ Back-end Developer focused on **Node.js, TypeScript, and REST APIs**, combining 
 | :--- | :--- |
 | **Back-end** | ![Node.js](https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=339933) ![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6) ![JavaScript](https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=F7DF1E) ![Python](https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3776AB) ![Deluge](https://img.shields.io/badge/Deluge-161B22?style=flat-square&logo=zoho&logoColor=E42527) |
 | **Databases & ORMs** | ![MySQL](https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=4479A1) ![MongoDB](https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=47A248) ![Sequelize](https://img.shields.io/badge/Sequelize-161B22?style=flat-square&logo=sequelize&logoColor=52B0E7) ![Mongoose](https://img.shields.io/badge/Mongoose-161B22?style=flat-square&logo=mongoose&logoColor=880000) |
-| **Cloud & DevOps** | ![AWS](https://img.shields.io/badge/AWS-161B22?style=flat-square&logo=amazonwebservices&logoColor=FF9900) ![Docker](https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED) ![Linux](https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=FCC624) ![Bash](https://img.shields.io/badge/Bash-161B22?style=flat-square&logo=gnubash&logoColor=4EAA25) ![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032) |
-| **Security** | ![OWASP](https://img.shields.io/badge/OWASP%20Top%2010-161B22?style=flat-square&logo=owasp&logoColor=2DD4BF) ![PoLP](https://img.shields.io/badge/Access%20Control%20%2F%20PoLP-161B22?style=flat-square&color=161B22) ![API Security](https://img.shields.io/badge/API%20Security-161B22?style=flat-square&color=161B22) |
+| **Cloud & DevOps** | ![AWS](https://img.shields.io/badge/AWS-161B22?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=2496ED) ![Linux](https://img.shields.io/badge/Linux-161B22?style=flat-square&logo=linux&logoColor=FCC624) ![Bash](https://img.shields.io/badge/Bash-161B22?style=flat-square&logo=gnubash&logoColor=4EAA25) ![Git](https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=F05032) |
+| **Security** | ![OWASP](https://img.shields.io/badge/OWASP%20Top%2010-161B22?style=flat-square&logo=owasp&logoColor=D96B27) ![PoLP](https://img.shields.io/badge/Access%20Control%20%2F%20PoLP-161B22?style=flat-square) ![API Security](https://img.shields.io/badge/API%20Security-161B22?style=flat-square) |
 
 ---
 
@@ -68,10 +96,45 @@ Back-end Developer focused on **Node.js, TypeScript, and REST APIs**, combining 
 
 ---
 
+### ⚙️ GitHub Stats
+
+<div align="center">
+  <table>
+    <tr>
+      <td>
+        <img
+          src="https://github-readme-stats.vercel.app/api?username=rickRiquie&show_icons=true&include_all_commits=true&title_color=D96B27&icon_color=D96B27&text_color=C9D1D9&bg_color=0D1117&border_color=30363D"
+          alt="GitHub Stats"
+        />
+      </td>
+      <td>
+        <img
+          src="https://github-readme-stats.vercel.app/api/top-langs/?username=rickRiquie&layout=compact&title_color=D96B27&text_color=C9D1D9&bg_color=0D1117&border_color=30363D"
+          alt="Top Languages"
+        />
+      </td>
+    </tr>
+  </table>
+  <br />
+  <img
+    src="https://streak-stats.demolab.com/?user=rickRiquie&background=0D1117&border=30363D&ring=D96B27&fire=D96B27&currStreakLabel=D96B27&sideLabels=C9D1D9&currStreakNum=F0F6FC&sideNums=F0F6FC&dates=8B949E"
+    alt="GitHub Streak"
+  />
+</div>
+
+---
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rickRiquie/rickRiquie/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rickRiquie/rickRiquie/output/github-contribution-grid-snake.svg" />
     <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/rickRiquie/rickRiquie/output/github-contribution-grid-snake.svg" />
   </picture>
+</p>
+
+<p align="center">
+  <img
+    src="https://komarev.com/ghpvc/?username=rickRiquie&label=Profile+Views&color=D96B27&style=flat-square"
+    alt="Profile Views"
+  />
 </p>

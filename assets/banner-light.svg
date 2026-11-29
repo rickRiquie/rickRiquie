@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="ricardo.almeida — dev · ia aplicada · cybersecurity">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F4F4F5" />
+      <stop offset="100%" stop-color="#E4E4E7" />
+    </linearGradient>
+    <style>
+      .title {
+        font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 40px;
+        font-weight: 700;
+      }
+      .subtitle {
+        font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 18px;
+        font-weight: 400;
+        letter-spacing: 2px;
+      }
+      .cursor {
+        animation: blink 1.2s ease-in-out infinite;
+      }
+      @keyframes blink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.15; }
+      }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="218" rx="14" fill="url(#bg-light)" stroke="#D4D4D8" stroke-width="2" />
+
+  <text x="233" y="108" class="title">
+    <tspan fill="#D96B27">&gt; </tspan><tspan fill="#18181B">ricardo.almeida</tspan>
+  </text>
+  <rect x="651" y="76" width="16" height="36" rx="2" fill="#D96B27" class="cursor" />
+
+  <text x="450" y="152" text-anchor="middle" fill="#52525B" class="subtitle">dev · ia aplicada · cybersecurity</text>
+</svg>
