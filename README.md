@@ -37,37 +37,39 @@ Desenvolvedor back-end júnior com base em **Node.js** e **TypeScript**, experi�
 
 ---
 
-### 💼 Experiência de trabalho
+### Experiência
 
 Na visão geral abaixo você encontra minha experiência profissional mais recente:
 
 <a href="https://itgoal.com.br/" target="_blank">
-  <img align="left" height="76" width="76" alt="ItGoal" src="./assets/itgoal.svg" />
+  <img align="left" height="80" width="80" alt="ItGoal" src="./assets/itgoal.png" />
 </a>
 
 **Desenvolvedor Zoho** <br/>
 [**ItGoal**](https://itgoal.com.br/) • Tempo integral · `2025 – Atual` <br/>
-Linguagens & Tecnologias: `Deluge`, `REST APIs`, `Zoho CRM/Desk`, `PoLP` <br/>
-Foco: Automação de regras de negócio, integrações via APIs REST, controle de acesso baseado em menor privilégio e monitoramento de fluxos de dados.
+Tecnologias: `Deluge`, `REST APIs`, `Zoho CRM/Desk`, `PoLP` <br/>
+Automações de regras de negócio, integrações REST e controle de acesso (PoLP).
 
-<br/>
+<br clear="left" />
+<br />
 
 <a href="https://compass.uol/" target="_blank">
-  <img align="left" height="76" width="76" alt="Compass.uol" src="./assets/compass.svg" />
+  <img align="left" height="80" width="80" alt="Compass.uol" src="./assets/compass.png" />
 </a>
 
 **Estagiário em Desenvolvimento Back-End** <br/>
 [**Compass.uol**](https://compass.uol/) • Estágio · `08/2024 – 01/2025` <br/>
-Linguagens & Tecnologias: `Node.js`, `TypeScript`, `MySQL`, `MongoDB`, `Docker`, `AWS` <br/>
-Foco: Desenvolvimento de microsserviços e APIs REST com Sequelize/Mongoose, conteinerização com Docker e times ágeis (Scrum) com code reviews.
+Tecnologias: `Node.js`, `TypeScript`, `MySQL`, `MongoDB`, `Docker`, `AWS` <br/>
+Microsserviços e APIs REST com Sequelize/Mongoose, Docker e times ágeis (Scrum).
 
-<br/>
+<br clear="left" />
+<br />
 
 Encontre-me no [**LinkedIn**](https://www.linkedin.com/in/ricardo-almeida-8277b2276/) para uma descrição mais detalhada da minha experiência profissional, formação e certificações.
 
 ---
 
-### 🛠️ Stack Técnica
+### Stack Técnica
 
 | Área | Tecnologias |
 | :--- | :--- |
@@ -78,7 +80,7 @@ Encontre-me no [**LinkedIn**](https://www.linkedin.com/in/ricardo-almeida-8277b2
 
 ---
 
-### 🎓 Formação & Certificações
+### Formação & Certificações
 
 - **Pós-graduação em Engenharia de Software com IA Aplicada** — Unipds *(em andamento)*
 - **CST em Defesa Cibernética** — Centro Universitário Senac *(2026)*
@@ -86,9 +88,9 @@ Encontre-me no [**LinkedIn**](https://www.linkedin.com/in/ricardo-almeida-8277b2
 
 ---
 
-### 🚀 Projeto em Destaque
+### Projeto em Destaque
 
-> **☁️ [Deploy de API Node.js na AWS](https://github.com/rickRiquie/aws_node_ago24_desafio03_aws)**
+> **[Deploy de API Node.js na AWS](https://github.com/rickRiquie/aws_node_ago24_desafio03_aws)**
 >
 > `Node.js` · `Docker` · `AWS EC2` · `MySQL`
 >
@@ -96,7 +98,7 @@ Encontre-me no [**LinkedIn**](https://www.linkedin.com/in/ricardo-almeida-8277b2
 
 ---
 
-### ⚙️ Estatísticas do GitHub
+### Estatísticas do GitHub
 
 <div align="center">
   <table>

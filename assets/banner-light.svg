@@ -4,6 +4,18 @@
       <stop offset="0%" stop-color="#F4F4F5" />
       <stop offset="100%" stop-color="#E4E4E7" />
     </linearGradient>
+    <clipPath id="type-clip">
+      <rect x="281" y="62" width="0" height="60">
+        <animate
+          attributeName="width"
+          values="0;24;48;72;96;120;144;168;192;216;240;264;288;312;336;370;370"
+          keyTimes="0;0.015;0.03;0.045;0.06;0.075;0.09;0.105;0.12;0.135;0.15;0.165;0.18;0.195;0.21;0.225;1"
+          dur="8s"
+          repeatCount="indefinite"
+          calcMode="discrete"
+        />
+      </rect>
+    </clipPath>
     <style>
       .title {
         font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
@@ -28,10 +40,18 @@
 
   <rect x="1" y="1" width="898" height="218" rx="14" fill="url(#bg-light)" stroke="#D4D4D8" stroke-width="2" />
 
-  <text x="233" y="108" class="title">
-    <tspan fill="#D96B27">&gt; </tspan><tspan fill="#18181B">ricardo.almeida</tspan>
-  </text>
-  <rect x="651" y="76" width="16" height="36" rx="2" fill="#D96B27" class="cursor" />
+  <text x="233" y="108" class="title" fill="#D96B27">&gt;</text>
+  <text x="281" y="108" class="title" fill="#18181B" clip-path="url(#type-clip)">ricardo.almeida</text>
+  <rect x="281" y="76" width="16" height="36" rx="2" fill="#D96B27" class="cursor">
+    <animate
+      attributeName="x"
+      values="281;305;329;353;377;401;425;449;473;497;521;545;569;593;617;651;651"
+      keyTimes="0;0.015;0.03;0.045;0.06;0.075;0.09;0.105;0.12;0.135;0.15;0.165;0.18;0.195;0.21;0.225;1"
+      dur="8s"
+      repeatCount="indefinite"
+      calcMode="discrete"
+    />
+  </rect>
 
   <text x="450" y="152" text-anchor="middle" fill="#52525B" class="subtitle">dev · ia aplicada · cybersecurity</text>
 </svg>
