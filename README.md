@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <strong>Desenvolvedor Back-end Júnior</strong> | Node.js · TypeScript · APIs REST | Cybersecurity · AWS Certified · IA Aplicada
+  <strong>Desenvolvedor Back-end Júnior</strong> | Node.js · TypeScript | Cybersecurity · AWS Certified · IA Aplicada
 </p>
 
 <p align="center">
@@ -33,13 +33,11 @@
 
 ### Sobre
 
-Desenvolvedor back-end júnior com base em **Node.js** e **TypeScript**, experiência em produção com integrações via **APIs REST** e formação em **Defesa Cibernética**. Atuo com automação de regras de negócio, microsserviços, bancos relacionais e não relacionais, Docker e AWS — sempre com foco em arquitetura limpa, controle de acesso (PoLP) e segurança de APIs.
+Sou desenvolvedor back-end e trabalho com **Node.js**, **TypeScript** e desenvolvimento de integrações. Sou formado em **Defesa Cibernética**, o que me fez trazer boas práticas de segurança, controle de acesso e cuidado com dados para o dia a dia do código. Hoje atuo com automações em produção e sigo me aprofundando em arquitetura, cloud (AWS) e IA aplicada.
 
 ---
 
 ### Experiência
-
-Na visão geral abaixo você encontra minha experiência profissional mais recente:
 
 <a href="https://itgoal.com.br/" target="_blank">
   <img align="left" height="80" width="80" alt="ItGoal" src="./assets/itgoal.png" />
@@ -47,8 +45,8 @@ Na visão geral abaixo você encontra minha experiência profissional mais recen
 
 **Desenvolvedor Zoho** <br/>
 [**ItGoal**](https://itgoal.com.br/) • Tempo integral · `2025 – Atual` <br/>
-Tecnologias: `Deluge`, `REST APIs`, `Zoho CRM/Desk`, `PoLP` <br/>
-Automações de regras de negócio, integrações REST e controle de acesso (PoLP).
+Tecnologias: `Deluge`, `Zoho CRM/Desk`, `Integrações`, `PoLP` <br/>
+Automações de regras de negócio, integrações entre sistemas e controle de acesso (PoLP).
 
 <br clear="left" />
 <br />
@@ -60,12 +58,12 @@ Automações de regras de negócio, integrações REST e controle de acesso (PoL
 **Estagiário em Desenvolvimento Back-End** <br/>
 [**Compass.uol**](https://compass.uol/) • Estágio · `08/2024 – 01/2025` <br/>
 Tecnologias: `Node.js`, `TypeScript`, `MySQL`, `MongoDB`, `Docker`, `AWS` <br/>
-Microsserviços e APIs REST com Sequelize/Mongoose, Docker e times ágeis (Scrum).
+Microsserviços e serviços back-end com Sequelize/Mongoose, Docker e times ágeis (Scrum).
 
 <br clear="left" />
 <br />
 
-Encontre-me no [**LinkedIn**](https://www.linkedin.com/in/ricardo-almeida-8277b2276/) para uma descrição mais detalhada da minha experiência profissional, formação e certificações.
+Mais detalhes sobre minha trajetória e certificações estão no meu [**LinkedIn**](https://www.linkedin.com/in/ricardo-almeida-8277b2276/).
 
 ---
 
@@ -82,8 +80,8 @@ Encontre-me no [**LinkedIn**](https://www.linkedin.com/in/ricardo-almeida-8277b2
 
 ### Formação & Certificações
 
-- **Pós-graduação em Engenharia de Software com IA Aplicada** — Unipds *(em andamento)*
-- **CST em Defesa Cibernética** — Centro Universitário Senac *(2026)*
+- **Pós-graduação em Engenharia de Software com IA Aplicada** | Unipds *(em andamento)*
+- **CST em Defesa Cibernética** | Centro Universitário Senac *(2026)*
 - **Certificações:** AWS Certified Cloud Practitioner · Cisco CyberOps Associate · Cisco CCNA · Novo Pentest Profissional *(Desec Security, em andamento)*
 
 ---
@@ -94,7 +92,7 @@ Encontre-me no [**LinkedIn**](https://www.linkedin.com/in/ricardo-almeida-8277b2
 >
 > `Node.js` · `Docker` · `AWS EC2` · `MySQL`
 >
-> Provisionamento e deploy de uma API REST em Node.js conteinerizada com Docker em uma instância EC2 na AWS, integrada a banco de dados relacional MySQL.
+> Provisionamento e deploy de uma aplicação Node.js conteinerizada com Docker em uma instância EC2 na AWS, integrada a banco de dados relacional MySQL.
 
 ---
 
@@ -105,13 +103,13 @@ Encontre-me no [**LinkedIn**](https://www.linkedin.com/in/ricardo-almeida-8277b2
     <tr>
       <td>
         <img
-          src="https://github-readme-stats.vercel.app/api?username=rickRiquie&show_icons=true&include_all_commits=true&title_color=D96B27&icon_color=D96B27&text_color=C9D1D9&bg_color=0D1117&border_color=30363D"
+          src="https://github-stats-extended.vercel.app/api?username=rickRiquie&show_icons=true&include_all_commits=true&title_color=D96B27&icon_color=D96B27&text_color=C9D1D9&bg_color=0D1117&border_color=30363D"
           alt="Estatísticas do GitHub"
         />
       </td>
       <td>
         <img
-          src="https://github-readme-stats.vercel.app/api/top-langs/?username=rickRiquie&layout=compact&title_color=D96B27&text_color=C9D1D9&bg_color=0D1117&border_color=30363D"
+          src="https://github-stats-extended.vercel.app/api/top-langs/?username=rickRiquie&layout=compact&title_color=D96B27&text_color=C9D1D9&bg_color=0D1117&border_color=30363D"
           alt="Linguagens mais usadas"
         />
       </td>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="ricardo.almeida | dev · applied ai · cybersecurity">
+  <defs>
+    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#161B22" />
+    </linearGradient>
+    <clipPath id="type-clip">
+      <rect x="281" y="62" width="0" height="60">
+        <animate
+          attributeName="width"
+          values="0;24;48;72;96;120;144;168;192;216;240;264;288;312;336;370;370"
+          keyTimes="0;0.015;0.03;0.045;0.06;0.075;0.09;0.105;0.12;0.135;0.15;0.165;0.18;0.195;0.21;0.225;1"
+          dur="8s"
+          repeatCount="indefinite"
+          calcMode="discrete"
+        />
+      </rect>
+    </clipPath>
+    <style>
+      .title {
+        font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 40px;
+        font-weight: 700;
+      }
+      .subtitle {
+        font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 18px;
+        font-weight: 400;
+        letter-spacing: 2px;
+      }
+      .cursor {
+        animation: blink 1.2s ease-in-out infinite;
+      }
+      @keyframes blink {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.15; }
+      }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="218" rx="14" fill="url(#bg-dark)" stroke="#30363D" stroke-width="2" />
+
+  <text x="233" y="108" class="title" fill="#D96B27">&gt;</text>
+  <text x="281" y="108" class="title" fill="#F0F6FC" clip-path="url(#type-clip)">ricardo.almeida</text>
+  <rect x="281" y="76" width="16" height="36" rx="2" fill="#D96B27" class="cursor">
+    <animate
+      attributeName="x"
+      values="281;305;329;353;377;401;425;449;473;497;521;545;569;593;617;651;651"
+      keyTimes="0;0.015;0.03;0.045;0.06;0.075;0.09;0.105;0.12;0.135;0.15;0.165;0.18;0.195;0.21;0.225;1"
+      dur="8s"
+      repeatCount="indefinite"
+      calcMode="discrete"
+    />
+  </rect>
+
+  <text x="450" y="152" text-anchor="middle" fill="#8B949E" class="subtitle">dev · applied ai · cybersecurity</text>
+</svg>

@@ -8,15 +8,15 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/ricardo-almeida-8277b2276/" target="_blank">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-      <img alt="> ricardo.almeida | dev · ia aplicada · cybersecurity" src="./assets/banner-dark.svg" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark-en.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light-en.svg" />
+      <img alt="> ricardo.almeida | dev · applied ai · cybersecurity" src="./assets/banner-dark-en.svg" width="100%" />
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <strong>Junior Back-end Developer</strong> | Node.js · TypeScript · REST APIs | Cybersecurity · AWS Certified · Applied AI
+  <strong>Junior Back-end Developer</strong> | Node.js · TypeScript | Cybersecurity · AWS Certified · Applied AI
 </p>
 
 <p align="center">
@@ -33,13 +33,11 @@
 
 ### About
 
-Junior Back-end Developer with a strong foundation in **Node.js** and **TypeScript**, production experience with **REST API** integrations, and a degree in **Cyber Defense**. I work with business rule automation, microservices, relational and non-relational databases, Docker, and AWS — focused on clean architecture, least-privilege access control (PoLP), and API security.
+I'm a back-end developer working with **Node.js**, **TypeScript**, and system integrations. With a degree in **Cyber Defense**, I bring security best practices, access control, and data protection into my daily engineering work. Currently building production automations while diving deeper into software architecture, AWS, and applied AI.
 
 ---
 
 ### Experience
-
-Below is an overview of my most recent work experience:
 
 <a href="https://itgoal.com.br/" target="_blank">
   <img align="left" height="80" width="80" alt="ItGoal" src="./assets/itgoal.png" />
@@ -47,8 +45,8 @@ Below is an overview of my most recent work experience:
 
 **Zoho Developer** <br/>
 [**ItGoal**](https://itgoal.com.br/) • Full-time · `2025 – Present` <br/>
-Technologies: `Deluge`, `REST APIs`, `Zoho CRM/Desk`, `PoLP` <br/>
-Business rule automation, REST integrations, and least-privilege access control (PoLP).
+Technologies: `Deluge`, `Zoho CRM/Desk`, `Integrations`, `PoLP` <br/>
+Business rule automation, system integrations, and least-privilege access control (PoLP).
 
 <br clear="left" />
 <br />
@@ -60,12 +58,12 @@ Business rule automation, REST integrations, and least-privilege access control 
 **Back-end Developer Intern** <br/>
 [**Compass.uol**](https://compass.uol/) • Internship · `08/2024 – 01/2025` <br/>
 Technologies: `Node.js`, `TypeScript`, `MySQL`, `MongoDB`, `Docker`, `AWS` <br/>
-Microservices and REST APIs with Sequelize/Mongoose, Docker, and Agile (Scrum) teams.
+Microservices and back-end services with Sequelize/Mongoose, Docker, and Agile (Scrum) teams.
 
 <br clear="left" />
 <br />
 
-Please find me on [**LinkedIn**](https://www.linkedin.com/in/ricardo-almeida-8277b2276/) for a more detailed description of my work experience, education, and certifications.
+More details about my background and certifications are on my [**LinkedIn**](https://www.linkedin.com/in/ricardo-almeida-8277b2276/).
 
 ---
 
@@ -82,8 +80,8 @@ Please find me on [**LinkedIn**](https://www.linkedin.com/in/ricardo-almeida-827
 
 ### Education & Certifications
 
-- **Postgraduate in Software Engineering with Applied AI** — Unipds *(in progress)*
-- **B.Tech in Cyber Defense** — Centro Universitário Senac *(2026)*
+- **Postgraduate in Software Engineering with Applied AI** | Unipds *(in progress)*
+- **B.Tech in Cyber Defense** | Centro Universitário Senac *(2026)*
 - **Certifications:** AWS Certified Cloud Practitioner · Cisco CyberOps Associate · Cisco CCNA · Novo Pentest Profissional *(Desec Security, in progress)*
 
 ---
@@ -94,7 +92,7 @@ Please find me on [**LinkedIn**](https://www.linkedin.com/in/ricardo-almeida-827
 >
 > `Node.js` · `Docker` · `AWS EC2` · `MySQL`
 >
-> Provisioning and deployment of a Docker-containerized Node.js REST API on an AWS EC2 instance, integrated with a MySQL relational database.
+> Provisioning and deployment of a Docker-containerized Node.js application on an AWS EC2 instance, integrated with a MySQL relational database.
 
 ---
 
@@ -105,13 +103,13 @@ Please find me on [**LinkedIn**](https://www.linkedin.com/in/ricardo-almeida-827
     <tr>
       <td>
         <img
-          src="https://github-readme-stats.vercel.app/api?username=rickRiquie&show_icons=true&include_all_commits=true&title_color=D96B27&icon_color=D96B27&text_color=C9D1D9&bg_color=0D1117&border_color=30363D"
+          src="https://github-stats-extended.vercel.app/api?username=rickRiquie&show_icons=true&include_all_commits=true&title_color=D96B27&icon_color=D96B27&text_color=C9D1D9&bg_color=0D1117&border_color=30363D"
           alt="GitHub Stats"
         />
       </td>
       <td>
         <img
-          src="https://github-readme-stats.vercel.app/api/top-langs/?username=rickRiquie&layout=compact&title_color=D96B27&text_color=C9D1D9&bg_color=0D1117&border_color=30363D"
+          src="https://github-stats-extended.vercel.app/api/top-langs/?username=rickRiquie&layout=compact&title_color=D96B27&text_color=C9D1D9&bg_color=0D1117&border_color=30363D"
           alt="Top Languages"
         />
       </td>
