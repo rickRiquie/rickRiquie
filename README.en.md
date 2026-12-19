@@ -86,13 +86,30 @@ More details about my background and certifications are on my [**LinkedIn**](htt
 
 ---
 
-### Featured Project
+### Featured Projects
 
-> **[AWS Node.js API Deployment](https://github.com/rickRiquie/aws_node_ago24_desafio03_aws)**
->
-> `Node.js` · `Docker` · `AWS EC2` · `MySQL`
->
-> Provisioning and deployment of a Docker-containerized Node.js application on an AWS EC2 instance, integrated with a MySQL relational database.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/rickRiquie/Karreira">
+        <strong>Karreira</strong>
+      </a>
+      <br />
+      <sub>Python · React · TypeScript · SQLite · Applied AI</sub>
+      <br /><br />
+      Local-first agent that collects, filters, and evaluates tech job listings with optional AI analysis (Gemini, Claude, or Codex), SSRF/CSRF protection, and a local web dashboard.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/rickRiquie/aws_node_ago24_desafio03_aws">
+        <strong>AWS Node.js API Deployment</strong>
+      </a>
+      <br />
+      <sub>Node.js · Docker · AWS EC2 · MySQL</sub>
+      <br /><br />
+      Provisioning and deployment of a Docker-containerized Node.js application on an AWS EC2 instance, integrated with a MySQL relational database.
+    </td>
+  </tr>
+</table>
 
 ---
 
