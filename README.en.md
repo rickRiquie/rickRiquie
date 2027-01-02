@@ -8,9 +8,9 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/ricardo-almeida-8277b2276/" target="_blank">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark-en.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light-en.svg" />
-      <img alt="> ricardo.pini | dev · applied ai · cybersecurity" src="./assets/banner-dark-en.svg" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-pini-dark-en.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/banner-pini-light-en.svg" />
+      <img alt="> ricardo.pini | dev · applied ai · cybersecurity" src="./assets/banner-pini-dark-en.svg" width="100%" />
     </picture>
   </a>
 </p>
