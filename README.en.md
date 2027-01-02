@@ -6,7 +6,7 @@
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ricardo-almeida-8277b2276/" target="_blank">
+  <a href="https://www.linkedin.com/in/ricardo-pini-8277b2276/" target="_blank">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-pini-dark-en.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/banner-pini-light-en.svg" />
@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ricardo-almeida-8277b2276/" target="_blank">
+  <a href="https://www.linkedin.com/in/ricardo-pini-8277b2276/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-D96B27?style=for-the-badge" alt="LinkedIn" />
   </a>
   <a href="mailto:ricardo.contato14@outlook.com">
@@ -63,7 +63,7 @@ Microservices and back-end services with Sequelize/Mongoose, Docker, and Agile (
 <br clear="left" />
 <br />
 
-More details about my background and certifications are on my [**LinkedIn**](https://www.linkedin.com/in/ricardo-almeida-8277b2276/).
+More details about my background and certifications are on my [**LinkedIn**](https://www.linkedin.com/in/ricardo-pini-8277b2276/).
 
 ---
 
