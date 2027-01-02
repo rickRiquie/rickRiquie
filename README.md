@@ -10,7 +10,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-      <img alt="> ricardo.almeida | dev · ia aplicada · cybersecurity" src="./assets/banner-dark.svg" width="100%" />
+      <img alt="> ricardo.pini | dev · ia aplicada · cybersecurity" src="./assets/banner-dark.svg" width="100%" />
     </picture>
   </a>
 </p>
